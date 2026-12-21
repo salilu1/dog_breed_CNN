@@ -17,9 +17,7 @@ export const metadata: Metadata = {
   title: "Dog Breed Classifier | AI-Powered Prediction",
   description:
     "Identify dog breeds using deep learning and MobileNetV2. Upload a dog image and get the predicted breed with confidence scores and top 3 predictions.",
-  icons: {
-    icon: "/favicon.ico",
-  },
+ 
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
