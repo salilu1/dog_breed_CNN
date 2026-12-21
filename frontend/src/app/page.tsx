@@ -52,8 +52,9 @@ export default function Home() {
       const formData = new FormData();
       formData.append("file", image);
 
-      const response = await fetch(
-        "http://localhost:8000/predict",
+      const API_URL = process.env.NEXT_PUBLIC_API_URL;
+
+const response = await fetch(`${API_URL}/predict`,
         {
           method: "POST",
           body: formData,
