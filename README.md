@@ -15,6 +15,16 @@ This project uses deep learning and transfer learning to identify dog breeds fro
 A fine-tuned MobileNetV2 model performs image classification. The model is served through a FastAPI backend, while a Next.js frontend provides an interactive interface for uploading images and viewing predictions.
 
 The application supports classification across 120 different dog breeds.
+## Application Screenshots
+
+### Home Page
+![Dog Breed Classifier Home Page](screenshots/home.png)
+
+### Prediction Result
+![Dog Breed Prediction Result](screenshots/prediction-result.png)
+
+### Top 3 Predictions
+![Top 3 Dog Breed Predictions](screenshots/top-predictions.png)
 
 ## Features
 
